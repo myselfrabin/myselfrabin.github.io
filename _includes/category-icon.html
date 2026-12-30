@@ -31,7 +31,9 @@
      {%- when "SSTI" -%}
   {%- assign _img = "/assets/images/icons/ssti_icon.svg" -%}
   {%- when "PortSwigger" -%}
-  {%- assign _img = "" -%}
+  {%- assign _img = "/assets/images/portswigger/portswigger-logo.webp" -%}
+    {%- when "Prototype Pollution" -%}
+  {%- assign _img = "/assets/images/portswigger/prototypePollution/prototype-pollution.webp" -%}
 {%- endcase -%}
 
 {%- assign _size = include.size | default: "32" -%}
