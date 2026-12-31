@@ -34,6 +34,8 @@
   {%- assign _img = "/assets/images/portswigger/portswigger-logo.webp" -%}
     {%- when "Prototype Pollution" -%}
   {%- assign _img = "/assets/images/portswigger/prototypePollution/prototype-pollution.webp" -%}
+ {%- when "SSRF" -%}
+  {%- assign _img = "/assets/images/ssrf-icon.webp" -%}
 {%- endcase -%}
 
 {%- assign _size = include.size | default: "32" -%}
