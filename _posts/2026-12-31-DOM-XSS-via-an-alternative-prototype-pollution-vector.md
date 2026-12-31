@@ -9,7 +9,7 @@ image:
   alt: "The eval() sink in searchLoggerAlternative.js"
 ---
 
-This is Lab 02 in the prototype pollution series. If you haven't read the theory and the first lab yet, start there: [Prototype Pollution Lab 01](/posts/prototype-pollution/).
+This is Lab 02 in the prototype pollution series. If you haven't read the theory and the first lab yet, start there: [Prototype Pollution Lab 01](/posts/DOM-XSS-via-client-side-prototype-pollution/).
 
 > **Platform:** PortSwigger Web Security Academy  **Category:** Client-Side  **Vulnerability:** Prototype Pollution to DOM XSS (via `eval`)
 
