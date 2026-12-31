@@ -1,5 +1,5 @@
 ---
-title: "DiceForge - Bugforge Weekly Challenge"
+title: "DiceForge - Bugforge Daily Challenge"
 date: 2026-12-31 18:00:00 +0000
 categories: [BugForge, SSRF]
 tags: [bugforge, ctf, offensive-security, api-security, ssrf, ip-spoofing, gobuster]
